@@ -1,10 +1,10 @@
 ## [Web Speech API: speech-recognition](http://simpl.info/stt/)
 
-* [ ] Record through microphone
-* [ ] permissions/promise/OAuth
-  * [ ] popup for granting user-permission to access microphone?
-* [ ] translate into text
-* [ ] save/store text in _model_, capture with JavaScript
+* [ ] A user can record through the microphone so that the API can transcribe that into text.
+* [ ] A user can grant any necessary permissions/promise/OAuth so that the APIs and the microphone will be authorized to function.
+  * [ ] A popup for granting user-permission to access the microphone or authorize other back-end tasks may be needed so that the APIs will be authorized to function.
+* [ ] A user can translate voice into text so that dictated notes and be transcribed into written notes/text.
+* [ ] U user can save/store text (in the _model_ as well as the _view_)
 * [ ] save in some format that can be passed to GoogleDrive (or Evernote equivalent)
 * [ ] pass to GoogleDrive save button function...
 
